@@ -1,10 +1,5 @@
 This repository contains the Python implementation accompanying the Master's thesis.
 
-The code implements simulation methods, Monte Carlo estimators, and numerical experiments for pricing derivatives written on cumulative loss processes driven by Hawkes processes.
-
-The repository also includes the scripts used to reproduce the numerical experiments presented in the thesis.
-
-
 # Repository Structure
 
 The main code is located in the `masterarbeit` package.
