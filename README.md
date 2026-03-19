@@ -36,6 +36,8 @@ masterarbeit/
 │ └─ experiments_hawkes_quantities/  
     Experiments computing quantities of the Hawkes process  
     (e.g. E[H_T], quantiles, probabilities).
+│ └─ hawkes_path_plot
+    Code for plotting a sample path of a Hawkes process, as used in the thesis
 
 ├─ run_experiment.py  
   Optional entry point for running experiments manually.

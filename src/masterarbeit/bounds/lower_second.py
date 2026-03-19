@@ -80,7 +80,7 @@ def _single_integrand_sample_with_poisson(
         # baseline times U_1^p >= ... >= U_p^p in (0,T)
         u_desc = sample_ordered_times_desc(n=p, T=T, rng=rng)
 
-        # baseline marks eta_i (we ignore vartheta)
+        # baseline marks eta_i 
         eta_p, _ = mark_model.sample(p, rng=rng)
 
         disc_u = np.exp(-kappa * (T - u_desc))
